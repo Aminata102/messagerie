@@ -1,5 +1,4 @@
-package com.utils;
-
+package com.messageriechat.utilitaires;
 
 import org.mindrot.jbcrypt.BCrypt;
 

@@ -2,7 +2,7 @@ package com.messageriechat.dao;
 
 import com.messageriechat.model.Message;
 import com.messageriechat.model.User;
-import com.messageriechat.utils.JpaUtil;
+import com.messageriechat.utilitaires.JpaUtil;
 import jakarta.persistence.EntityManager;
 
 import java.util.List;

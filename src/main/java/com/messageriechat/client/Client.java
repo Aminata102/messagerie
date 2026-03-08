@@ -1,6 +1,6 @@
 package com.messageriechat.client;
 
-import com.messageriechat.utils.Protocol;
+import com.messageriechat.utilitaires.Protocol;
 
 import java.io.BufferedReader;
 import java.io.IOException;

@@ -3,7 +3,7 @@ package com.messageriechat.dao;
 
 
 import com.messageriechat.model.User;
-import com.messageriechat.utils.JpaUtil;
+import com.messageriechat.utilitaires.JpaUtil;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.NoResultException;
 
@@ -52,7 +52,6 @@ public class UserDAO {
         }
     }
 
-    // 📋 Récupérer tous les utilisateurs
     // 📋 Récupérer tous les utilisateurs
     public List<User> findAll() {
         EntityManager em = JpaUtil.getEntityManagerFactory().createEntityManager();
@@ -134,4 +133,6 @@ public class UserDAO {
             em.close();
         }
     }
+
+
 }

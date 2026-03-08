@@ -1,4 +1,4 @@
-package com.utils;
+package com.messageriechat.utilitaires;
 
 public class Protocol {
 
